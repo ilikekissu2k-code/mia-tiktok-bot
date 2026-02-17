@@ -1,0 +1,11 @@
+{
+  "name": "mia-tiktok-bot",
+  "version": "1.0.0",
+  "description": "Mia TikTok Live Auto Chat Bot ❤️",
+  "type": "module",
+  "main": "mia_live_bot.js",
+  "dependencies": {
+    "openai": "^4.37.0",
+    "tiktok-live-connector": "^0.5.13"
+  }
+}

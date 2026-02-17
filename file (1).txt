@@ -1,0 +1,8 @@
+1️⃣ Cài Node.js tại https://nodejs.org, chọn bản LTS
+2️⃣ Giải nén mia-tiktok-bot.zip ra ổ C hoặc Desktop
+3️⃣ Mở CMD tại thư mục đó, gõ:
+    npm install
+4️⃣ (Tùy chọn) bật AI:
+    Lấy key tại https://platform.openai.com/account/api-keys
+    setx OPENAI_API_KEY "sk-xxx..."
+5️⃣ Click file runMia.bat để khởi chạy.
